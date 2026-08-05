@@ -1,0 +1,60 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3086686d263b7ee40bf718685e12bd74, type: 3}
+  m_Name: Level_04
+  m_EditorClassIdentifier: 
+  levelID: 0
+  gridWidth: 6
+  gridHeight: 10
+  tilesToSpawn:
+  - tilePrefab: {fileID: 6616088558680666125, guid: 8404e96741019444da3eb67da093b5bb, type: 3}
+    position: {x: 0, y: 0}
+    rotationZ: 0
+  - tilePrefab: {fileID: 6616088558680666125, guid: 8404e96741019444da3eb67da093b5bb, type: 3}
+    position: {x: 5, y: 0}
+    rotationZ: 0
+  - tilePrefab: {fileID: 5229845818674396083, guid: 8267146bdf4ec7c4faecb96c4c32119c, type: 3}
+    position: {x: 0, y: 9}
+    rotationZ: 0
+  - tilePrefab: {fileID: 5229845818674396083, guid: 8267146bdf4ec7c4faecb96c4c32119c, type: 3}
+    position: {x: 5, y: 9}
+    rotationZ: 0
+  - tilePrefab: {fileID: 3296468656181232924, guid: edc9a2a16015cb745a150932ca0db7a9, type: 3}
+    position: {x: 1, y: 6}
+    rotationZ: 0
+  - tilePrefab: {fileID: 3296468656181232924, guid: edc9a2a16015cb745a150932ca0db7a9, type: 3}
+    position: {x: 4, y: 3}
+    rotationZ: 0
+  - tilePrefab: {fileID: 1174655939950128661, guid: 333f4135586c23a439c440a3435dc2c4, type: 3}
+    position: {x: 0, y: 4}
+    rotationZ: 0
+  - tilePrefab: {fileID: 1174655939950128661, guid: 333f4135586c23a439c440a3435dc2c4, type: 3}
+    position: {x: 5, y: 5}
+    rotationZ: 0
+  - tilePrefab: {fileID: 1174655939950128661, guid: 333f4135586c23a439c440a3435dc2c4, type: 3}
+    position: {x: 2, y: 5}
+    rotationZ: 0
+  - tilePrefab: {fileID: 1174655939950128661, guid: 333f4135586c23a439c440a3435dc2c4, type: 3}
+    position: {x: 3, y: 4}
+    rotationZ: 0
+  - tilePrefab: {fileID: 1174655939950128661, guid: 333f4135586c23a439c440a3435dc2c4, type: 3}
+    position: {x: 3, y: 7}
+    rotationZ: 0
+  - tilePrefab: {fileID: 1174655939950128661, guid: 333f4135586c23a439c440a3435dc2c4, type: 3}
+    position: {x: 0, y: 7}
+    rotationZ: 0
+  - tilePrefab: {fileID: 1174655939950128661, guid: 333f4135586c23a439c440a3435dc2c4, type: 3}
+    position: {x: 2, y: 8}
+    rotationZ: 0
+  - tilePrefab: {fileID: 1174655939950128661, guid: 333f4135586c23a439c440a3435dc2c4, type: 3}
+    position: {x: 5, y: 8}
+    rotationZ: 0
